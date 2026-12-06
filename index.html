@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MedPoint — медичний центр у Львові</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Шапка сайту -->
+    <header class="header">
+        <div class="container header__inner">
+
+            <a class="logo" href="#" aria-label="MedPoint — головна">
+                <span class="logo__icon" aria-hidden="true">✚</span>
+
+                <span class="logo__text">
+                    <span class="logo__name">MedPoint</span>
+                    <span class="logo__subtitle">Медичний центр</span>
+                </span>
+            </a>
+
+            <!-- Прапорець зберігає стан мобільного меню -->
+            <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Показати меню"
+                aria-controls="main-navigation">
+
+            <!-- Іконка відкриття меню -->
+            <label class="burger" for="nav-toggle">
+                <span></span>
+            </label>
+
+            <nav class="navigation" id="main-navigation" aria-label="Основна навігація">
+                <div class="navigation__panel">
+
+                    <div class="navigation__heading">
+                        <span>Меню</span>
+
+                        <label class="navigation__close" for="nav-toggle">
+                            <span aria-hidden="true">×</span>
+                            <span class="visually-hidden">Закрити меню</span>
+                        </label>
+                    </div>
+
+                    <a href="#about">Про клініку</a>
+                    <a href="#services">Послуги</a>
+                    <a href="#doctors">Лікарі</a>
+                    <a href="#contacts">Контакти</a>
+
+                    <a class="button navigation__appointment" href="#appointment">
+                        <span>Записатися</span>
+
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M6 18L18 6M6 6H18V18" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+
+                </div>
+            </nav>
+
+            <!-- Затемнення: натискання закриває меню -->
+            <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+
+            <a class="button header__appointment" href="#appointment">
+                Записатися
+            </a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Головний банер -->
+        <section class="hero">
+            <div class="container">
+
+                <p class="hero__label">
+                    Приватна клініка у Львові
+                </p>
+
+                <h1 class="hero__title">
+                    Ваше здоров’я.<br>
+                    Наша турбота.
+                </h1>
+
+                <p class="hero__description">
+                    Консультації спеціалістів, діагностика та уважне
+                    ставлення до вас і вашої родини.
+                </p>
+
+                <a class="button button--hero" href="#appointment">
+                    <span>Записатися на прийом</span>
+
+                    <svg class="button__arrow" width="28" height="28" viewBox="0 0 28 28" fill="none"
+                        aria-hidden="true">
+                        <path d="M5 23L23 5M5 5H23V23" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Інформація про клініку -->
+        <section class="about" id="about">
+            <div class="container about__inner">
+
+                <!-- Фото зліва -->
+                <img class="about__image" src="img/about.webp" alt="Світлий інтер’єр медичного центру MedPoint"
+                    width="1200" height="1135" loading="lazy" decoding="async">
+                <!-- Текст і переваги справа -->
+                <div class="about__content">
+
+                    <p class="section-label">Про MedPoint</p>
+
+                    <h2 class="section-title">
+                        Простір, де про вас дбають
+                    </h2>
+
+                    <p class="about__description">
+                        Ми поєднуємо досвід лікарів, сучасну діагностику
+                        та уважне ставлення до кожного пацієнта.
+                        Допомагаємо розібратися у вашому стані
+                        та обрати зрозумілий шлях до кращого самопочуття.
+                    </p>
+
+                    <div class="benefits">
+
+                        <article class="benefit">
+                            <span class="benefit__icon">
+                                <img src="img/benefit-care.svg" alt="">
+                            </span>
+
+                            <div class="benefit__content">
+                                <h3>Уважні фахівці</h3>
+
+                                <p>
+                                    Слухаємо, пояснюємо та враховуємо
+                                    індивідуальні потреби.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="benefit">
+                            <span class="benefit__icon">
+                                <img src="img/benefit-diagnostics.svg" alt="">
+                            </span>
+
+                            <div class="benefit__content">
+                                <h3>Сучасна діагностика</h3>
+
+                                <p>
+                                    Обстеження, які допомагають
+                                    отримати необхідну інформацію
+                                    про ваше здоров’я.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="benefit">
+                            <span class="benefit__icon">
+                                <img src="img/benefit-booking.svg" alt="">
+                            </span>
+
+                            <div class="benefit__content">
+                                <h3>Зручний запис</h3>
+
+                                <p>
+                                    Залиште заявку — адміністратор
+                                    допоможе узгодити час прийому.
+                                </p>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- Медичні напрямки -->
+        <section class="services" id="services">
+            <div class="container">
+
+                <div class="services__heading">
+
+                    <div class="services__heading-left">
+                        <p class="section-label">Напрямки допомоги</p>
+
+                        <h2 class="section-title services__title">
+                            Турбота, що починається з<br>
+                            вас
+                        </h2>
+                    </div>
+
+                    <p class="services__description">
+                        Від профілактичного огляду до консультації спеціаліста —
+                        знайдіть потрібну допомогу в одному просторі.
+                    </p>
+
+                </div>
+
+
+                <div class="services__list">
+
+                    <article class="service-card service-card--yellow">
+                        <div class="service-card__top">
+                            <img class="service-card__icon" src="img/service-family.svg" alt="">
+
+                            <a class="service-card__link" href="#appointment" aria-label="Записатися: сімейна медицина">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                                    <path d="M5 23L23 5M5 5H23V23" stroke="currentColor" stroke-width="1.5" />
+                                </svg>
+                            </a>
+                        </div>
+
+                        <h3>Сімейна медицина</h3>
+
+                        <p>
+                            Перший крок до розуміння свого здоров’я:
+                            консультації, профілактика та супровід родини.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__top">
+                            <img class="service-card__icon" src="img/service-cardiology.svg" alt="">
+
+                            <a class="service-card__link" href="#appointment" aria-label="Записатися: кардіологія">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                                    <path d="M5 23L23 5M5 5H23V23" stroke="currentColor" stroke-width="1.5" />
+                                </svg>
+                            </a>
+                        </div>
+
+                        <h3>Кардіологія</h3>
+
+                        <p>
+                            Увага до вашого серця: оцінка симптомів,
+                            обстеження та рекомендації для щоденного життя.
+                        </p>
+                    </article>
+
+                    <article class="service-card service-card--yellow">
+                        <div class="service-card__top">
+                            <img class="service-card__icon" src="img/service-neurology.svg" alt="">
+
+                            <a class="service-card__link" href="#appointment" aria-label="Записатися: неврологія">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                                    <path d="M5 23L23 5M5 5H23V23" stroke="currentColor" stroke-width="1.5" />
+                                </svg>
+                            </a>
+                        </div>
+
+                        <h3>Неврологія</h3>
+
+                        <p>
+                            Допомога при головному болю, порушеннях сну
+                            та інших скаргах на роботу нервової системи.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__top">
+                            <img class="service-card__icon" src="img/service-gynecology.svg" alt="">
+
+                            <a class="service-card__link" href="#appointment" aria-label="Записатися: гінекологія">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                                    <path d="M5 23L23 5M5 5H23V23" stroke="currentColor" stroke-width="1.5" />
+                                </svg>
+                            </a>
+                        </div>
+
+                        <h3>Гінекологія</h3>
+
+                        <p>
+                            Делікатна турбота про жіноче здоров’я:
+                            профілактичні огляди та індивідуальні консультації.
+                        </p>
+                    </article>
+
+                    <article class="service-card service-card--yellow">
+                        <div class="service-card__top">
+                            <img class="service-card__icon" src="img/service-pediatrics.svg" alt="">
+
+                            <a class="service-card__link" href="#appointment" aria-label="Записатися: педіатрія">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                                    <path d="M5 23L23 5M5 5H23V23" stroke="currentColor" stroke-width="1.5" />
+                                </svg>
+                            </a>
+                        </div>
+
+                        <h3>Педіатрія</h3>
+
+                        <p>
+                            Дбайливий підхід до малечі: огляди,
+                            спостереження за розвитком і підтримка батьків.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__top">
+                            <img class="service-card__icon" src="img/service-ultrasound.svg" alt="">
+
+                            <a class="service-card__link" href="#appointment" aria-label="Записатися: УЗД">
+                                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                                    <path d="M5 23L23 5M5 5H23V23" stroke="currentColor" stroke-width="1.5" />
+                                </svg>
+                            </a>
+                        </div>
+
+                        <h3>УЗД</h3>
+
+                        <p>
+                            Ультразвукові дослідження для уточнення
+                            діагнозу та зрозумілі пояснення результатів.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+        <!-- Секція з фоновим відео -->
+        <section class="clinic-video" aria-labelledby="clinic-video-title">
+
+            <video class="clinic-video__media" src="video/clinic.mp4" poster="img/video-poster.webp" autoplay muted loop
+                playsinline aria-hidden="true"></video>
+
+            <div class="container clinic-video__content">
+                <p class="section-label">Ваш візит у MedPoint</p>
+
+                <h2 class="clinic-video__title" id="clinic-video-title">
+                    Зробіть перший крок.<br>
+                    Ми будемо поруч.
+                </h2>
+
+                <p class="clinic-video__description">
+                    Вислухаємо ваші запитання, приділимо увагу деталям
+                    і зрозуміло пояснимо наступні кроки.
+                </p>
+
+                <a class="button clinic-video__button" href="#appointment">
+                    <span>Запланувати візит</span>
+
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M6 18L18 6M6 6H18V18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+
+        </section>
+        <!-- Наша команда -->
+        <section class="doctors" id="doctors">
+            <div class="container">
+
+                <div class="doctors__heading">
+                    <div class="doctors__heading-left">
+                        <p class="section-label">Наша команда</p>
+
+                        <h2 class="section-title doctors__title">
+                            Люди, яким важливо, як ви почуваєтесь
+                        </h2>
+                    </div>
+
+                    <p class="doctors__description">
+                        Знайомство — перший крок до довіри.
+                        Оберіть фахівця, з яким вам буде комфортно.
+                    </p>
+                </div>
+
+                <div class="doctors__list">
+
+                    <!-- Перший лікар -->
+                    <article class="doctor-card">
+                        <img class="doctor-card__image" src="img/doctor-1.webp" alt="Олена Коваль — сімейна лікарка"
+                            width="800" height="692" loading="lazy" decoding="async">
+
+                        <div class="doctor-card__content">
+                            <h3 class="doctor-card__name">Олена Коваль</h3>
+
+                            <p class="doctor-card__specialty">
+                                Сімейна лікарка
+                            </p>
+
+                            <a class="button doctor-card__button" href="#appointment">
+                                <span>Записатися</span>
+
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M6 18L18 6M6 6H18V18" stroke="currentColor" stroke-width="1.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Другий лікар -->
+                    <article class="doctor-card">
+                        <img class="doctor-card__image" src="img/doctor-2.webp" alt="Андрій Мельник — кардіолог"
+                            width="800" height="692" loading="lazy" decoding="async">
+                        <div class="doctor-card__content">
+                            <h3 class="doctor-card__name">Андрій Мельник</h3>
+
+                            <p class="doctor-card__specialty">
+                                Кардіолог
+                            </p>
+
+                            <a class="button doctor-card__button" href="#appointment">
+                                <span>Записатися</span>
+
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M6 18L18 6M6 6H18V18" stroke="currentColor" stroke-width="1.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Третій лікар -->
+                    <article class="doctor-card">
+                        <img class="doctor-card__image" src="img/doctor-3.webp" alt="Софія Бондар — педіатриня"
+                            width="800" height="692" loading="lazy" decoding="async">
+
+                        <div class="doctor-card__content">
+                            <h3 class="doctor-card__name">Софія Бондар</h3>
+
+                            <p class="doctor-card__specialty">
+                                Педіатриня
+                            </p>
+
+                            <a class="button doctor-card__button" href="#appointment">
+                                <span>Записатися</span>
+
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M6 18L18 6M6 6H18V18" stroke="currentColor" stroke-width="1.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+        <!-- Відгуки пацієнтів -->
+        <section class="reviews" id="reviews">
+            <div class="container">
+
+                <h2 class="reviews__title">
+                    Відгуки наших пацієнтів
+                </h2>
+
+                <p class="reviews__description">
+                    Дякуємо, що довіряєте нам турботу про своє здоров’я
+                </p>
+
+                <div class="reviews__slider">
+
+                    <!-- Стан перемикача відгуків -->
+                    <input class="reviews__radio" type="radio" name="review" id="review-1" aria-label="Перший відгук"
+                        checked>
+
+                    <input class="reviews__radio" type="radio" name="review" id="review-2" aria-label="Другий відгук">
+
+                    <input class="reviews__radio" type="radio" name="review" id="review-3" aria-label="Третій відгук">
+
+                    <div class="reviews__list">
+
+                        <article class="review-card">
+                            <div class="review-card__stars" aria-label="5 із 5 зірок">
+                                <span aria-hidden="true">☆ ☆ ☆ ☆ ☆</span>
+                            </div>
+
+                            <p class="review-card__text">
+                                Лікар уважно вислухав, відповів на всі запитання
+                                та зрозуміло пояснив наступні кроки.
+                                На прийомі почувалася спокійно.
+                            </p>
+
+                            <div class="review-card__author">
+                                <span class="review-card__avatar" aria-hidden="true">
+                                    ОК
+                                </span>
+                                <span class="review-card__name">Олена К.</span>
+                            </div>
+                        </article>
+
+                        <article class="review-card">
+                            <div class="review-card__stars" aria-label="5 із 5 зірок">
+                                <span aria-hidden="true">☆ ☆ ☆ ☆ ☆</span>
+                            </div>
+
+                            <p class="review-card__text">
+                                Зручно записався на консультацію.
+                                Привітний персонал, комфортна атмосфера
+                                та чіткі пояснення щодо обстеження.
+                            </p>
+
+                            <div class="review-card__author">
+                                <span class="review-card__avatar" aria-hidden="true">
+                                    АМ
+                                </span>
+                                <span class="review-card__name">Андрій М.</span>
+                            </div>
+                        </article>
+
+                        <article class="review-card">
+                            <div class="review-card__stars" aria-label="5 із 5 зірок">
+                                <span aria-hidden="true">☆ ☆ ☆ ☆ ☆</span>
+                            </div>
+
+                            <p class="review-card__text">
+                                Була на прийомі з дитиною. Сподобалися
+                                доброзичливе ставлення та терплячість лікаря.
+                                Дякую за увагу!
+                            </p>
+
+                            <div class="review-card__author">
+                                <span class="review-card__avatar" aria-hidden="true">
+                                    ІС
+                                </span>
+                                <span class="review-card__name">Ірина С.</span>
+                            </div>
+                        </article>
+
+                    </div>
+
+                    <!-- Стрілки для першого відгуку -->
+                    <div class="reviews__controls reviews__controls--1">
+                        <label class="reviews__arrow" for="review-3">
+                            <span aria-hidden="true">‹</span>
+                            <span class="visually-hidden">Попередній відгук</span>
+                        </label>
+
+                        <label class="reviews__arrow" for="review-2">
+                            <span aria-hidden="true">›</span>
+                            <span class="visually-hidden">Наступний відгук</span>
+                        </label>
+                    </div>
+
+                    <!-- Стрілки для другого відгуку -->
+                    <div class="reviews__controls reviews__controls--2">
+                        <label class="reviews__arrow" for="review-1">
+                            <span aria-hidden="true">‹</span>
+                            <span class="visually-hidden">Попередній відгук</span>
+                        </label>
+
+                        <label class="reviews__arrow" for="review-3">
+                            <span aria-hidden="true">›</span>
+                            <span class="visually-hidden">Наступний відгук</span>
+                        </label>
+                    </div>
+
+                    <!-- Стрілки для третього відгуку -->
+                    <div class="reviews__controls reviews__controls--3">
+                        <label class="reviews__arrow" for="review-2">
+                            <span aria-hidden="true">‹</span>
+                            <span class="visually-hidden">Попередній відгук</span>
+                        </label>
+
+                        <label class="reviews__arrow" for="review-1">
+                            <span aria-hidden="true">›</span>
+                            <span class="visually-hidden">Наступний відгук</span>
+                        </label>
+                    </div>
+
+                    <!-- Крапочки також перемикають відгуки -->
+                    <div class="reviews__dots" aria-hidden="true">
+                        <label class="reviews__dot" for="review-1"></label>
+                        <label class="reviews__dot" for="review-2"></label>
+                        <label class="reviews__dot" for="review-3"></label>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Вартість послуг -->
+        <section class="prices" id="prices" aria-labelledby="prices-title">
+            <div class="container">
+
+                <p class="section-label">Вартість послуг</p>
+
+                <h2 class="section-title" id="prices-title">
+                    Зрозумілі ціни на вашу турботу
+                </h2>
+
+                <p class="prices__description">
+                    Перегляньте вартість консультацій і обстежень.
+                    Деталі візиту допоможе уточнити адміністратор.
+                </p>
+
+                <div class="prices__table-wrap" role="region" aria-labelledby="prices-title"
+                    aria-describedby="prices-hint" tabindex="0">
+                    <table class="price-table">
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Послуга</th>
+                                <th scope="col">Тривалість</th>
+                                <th scope="col">Вартість</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Консультація сімейного лікаря</th>
+                                <td>30 хв</td>
+                                <td>700 грн</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Консультація кардіолога</th>
+                                <td>40 хв</td>
+                                <td>900 грн</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Консультація невролога</th>
+                                <td>40 хв</td>
+                                <td>900 грн</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Консультація гінеколога</th>
+                                <td>40 хв</td>
+                                <td>950 грн</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Консультація педіатра</th>
+                                <td>30 хв</td>
+                                <td>750 грн</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">УЗД щитоподібної залози</th>
+                                <td>20 хв</td>
+                                <td>600 грн</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Пакети послуг -->
+        <section class="packages" id="packages" aria-labelledby="packages-title">
+            <div class="container">
+
+                <div class="packages__heading">
+                    <p class="section-label">Пакети послуг</p>
+
+                    <h2 class="section-title" id="packages-title">
+                        Більше турботи в одному пакеті
+                    </h2>
+
+                    <p class="packages__description">
+                        Оберіть пакет, що відповідає вашим потребам.
+                    </p>
+                </div>
+
+                <div class="packages__list">
+
+                    <!-- Перший пакет -->
+                    <article class="package-card">
+                        <h3 class="package-card__title">
+                            Знайомство з лікарем
+                        </h3>
+
+                        <p class="package-card__description">
+                            Первинна консультація та повторна зустріч
+                            для обговорення рекомендацій.
+                        </p>
+
+                        <p class="package-card__price">
+                            1 200 <span>грн / пакет</span>
+                        </p>
+
+                        <ul class="package-card__features">
+                            <li>Первинна консультація сімейного лікаря</li>
+                            <li>Індивідуальні рекомендації</li>
+                            <li>Одна повторна консультація</li>
+                        </ul>
+
+                        <a class="button button--outline package-card__button" href="#appointment"
+                            aria-label="Записатися на пакет «Знайомство з лікарем»">
+                            Записатися
+                        </a>
+                    </article>
+
+                    <!-- Виділений пакет -->
+                    <article class="package-card package-card--featured">
+                        <p class="package-card__badge">Популярний пакет</p>
+
+                        <h3 class="package-card__title">
+                            Турбота про родину
+                        </h3>
+
+                        <p class="package-card__description">
+                            Окремі консультації для дорослого та дитини
+                            зі зручним узгодженням часу.
+                        </p>
+
+                        <p class="package-card__price">
+                            1 350 <span>грн / пакет</span>
+                        </p>
+
+                        <ul class="package-card__features">
+                            <li>Консультація сімейного лікаря для дорослого</li>
+                            <li>Консультація педіатра для дитини</li>
+                            <li>Рекомендації для кожного відвідувача</li>
+                        </ul>
+
+                        <a class="button button--primary package-card__button" href="#appointment"
+                            aria-label="Записатися на пакет «Турбота про родину»">
+                            Записатися
+                        </a>
+                    </article>
+
+                    <!-- Третій пакет -->
+                    <article class="package-card">
+                        <h3 class="package-card__title">
+                            Супровід спеціаліста
+                        </h3>
+
+                        <p class="package-card__description">
+                            Дві зустрічі з фахівцем одного напрямку
+                            для послідовного обговорення вашого стану.
+                        </p>
+
+                        <p class="package-card__price">
+                            1 600 <span>грн / пакет</span>
+                        </p>
+
+                        <ul class="package-card__features">
+                            <li>Первинна консультація кардіолога або невролога</li>
+                            <li>Одна повторна консультація того самого фахівця</li>
+                            <li>Обговорення результатів наявних обстежень</li>
+                            <li>Уточнення подальших рекомендацій</li>
+                        </ul>
+
+                        <a class="button button--outline package-card__button" href="#appointment"
+                            aria-label="Записатися на пакет «Супровід спеціаліста»">
+                            Записатися
+                        </a>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Запис на прийом -->
+        <section class="appointment" id="appointment">
+            <div class="container">
+
+                <div class="appointment__inner">
+
+                    <!-- Текст зліва -->
+                    <div class="appointment__content">
+                        <p class="section-label">Ми поруч</p>
+
+                        <h2 class="appointment__title">
+                            Зробіть крок до<br>
+                            кращого<br>
+                            самопочуття
+                        </h2>
+
+                        <p class="appointment__description">
+                            Залиште контактні дані. Ми зв’яжемося з вами,
+                            допоможемо обрати спеціаліста та узгодимо час візиту.
+                        </p>
+                    </div>
+
+                    <!-- Форма справа -->
+                    <form class="appointment__form" action="https://formspree.io/f/maejydgb" method="post">
+
+                        <!-- Контактні дані -->
+                        <fieldset class="appointment__group">
+                            <legend class="appointment__legend">Ваші контакти</legend>
+
+                            <div class="appointment__row">
+                                <div class="appointment__field">
+                                    <label for="patient-name">Ім’я *</label>
+
+                                    <input id="patient-name" name="name" type="text" placeholder="Ваше ім’я"
+                                        autocomplete="given-name" maxlength="60" required>
+                                </div>
+
+                                <div class="appointment__field">
+                                    <label for="patient-phone">Телефон *</label>
+
+                                    <input id="patient-phone" name="phone" type="tel" placeholder="+380XXXXXXXXX"
+                                        autocomplete="tel" pattern="\+380[0-9]{9}"
+                                        title="Введіть +380 і ще 9 цифр без пробілів" aria-describedby="phone-hint"
+                                        required>
+
+                                    <small class="appointment__hint" id="phone-hint">
+                                        Формат: +380 і ще 9 цифр, без пробілів.
+                                    </small>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <!-- Інформація про візит -->
+                        <fieldset class="appointment__group">
+                            <legend class="appointment__legend">Ваш візит</legend>
+
+                            <div class="appointment__row">
+                                <div class="appointment__field">
+                                    <label for="patient-service">Напрямок *</label>
+
+                                    <select id="patient-service" name="service" required>
+                                        <option value="" disabled selected>
+                                            Оберіть напрямок
+                                        </option>
+                                        <option value="family">Сімейна медицина</option>
+                                        <option value="cardiology">Кардіологія</option>
+                                        <option value="neurology">Неврологія</option>
+                                        <option value="gynecology">Гінекологія</option>
+                                        <option value="pediatrics">Педіатрія</option>
+                                        <option value="ultrasound">УЗД</option>
+                                    </select>
+                                </div>
+
+                                <div class="appointment__field">
+                                    <label for="patient-date">Бажана дата</label>
+
+                                    <input id="patient-date" name="date" type="date" aria-describedby="date-hint">
+
+                                    <small class="appointment__hint" id="date-hint">
+                                        Остаточний час узгодимо телефоном.
+                                    </small>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <div class="appointment__field">
+                            <label for="patient-comment">Коментар</label>
+
+                            <textarea id="patient-comment" name="comment" rows="4" maxlength="500"
+                                placeholder="Наприклад, коли вам зручно зателефонувати"></textarea>
+                        </div>
+
+                        <!-- Обов’язкова згода -->
+                        <div class="appointment__agreement">
+                            <input id="patient-agree" name="consent" type="checkbox" value="yes"
+                                aria-describedby="appointment-privacy" required>
+
+                            <label for="patient-agree">
+                                Погоджуюся на обробку контактних даних для зв’язку
+                                щодо запису на прийом *
+                            </label>
+                        </div>
+
+                        <button class="button appointment__button" type="submit">
+                            <span>Записатися на прийом</span>
+
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M6 18L18 6M6 6H18V18" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+
+                        <p class="appointment__notice" id="appointment-privacy">
+                            Контактні дані використовуються для узгодження візиту.
+                            Поля із * обов’язкові. Це навчальний сайт:
+                            для перевірки використовуйте тестові дані.
+                        </p>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Нижня частина сайту -->
+    <footer class="footer" id="contacts">
+        <div class="container footer__inner">
+
+            <!-- Логотип та опис -->
+            <div class="footer__brand">
+                <a class="logo" href="#" aria-label="MedPoint — головна">
+                    <span class="logo__icon" aria-hidden="true">✚</span>
+
+                    <span class="logo__text">
+                        <span class="logo__name">MedPoint</span>
+                        <span class="logo__subtitle">Медичний центр</span>
+                    </span>
+                </a>
+
+                <p class="footer__description">
+                    Уважна медицина. Людяна турбота.<br>
+                    Поруч із вами у Львові.
+                </p>
+            </div>
+
+            <!-- Навігація -->
+            <nav class="footer__navigation" aria-label="Навігація у футері">
+                <h2 class="footer__title">Клініка</h2>
+
+                <ul class="footer__links">
+                    <li><a href="#about">Про клініку</a></li>
+                    <li><a href="#services">Послуги</a></li>
+                    <li><a href="#doctors">Лікарі</a></li>
+                </ul>
+            </nav>
+
+            <!-- Контакти -->
+            <div class="footer__contacts">
+                <h2 class="footer__title">Контакти · Львів</h2>
+
+                <address class="footer__address">
+                    <p>м. Львів, вул. Затишна, 12</p>
+
+                    <a href="tel:+380931300086">
+                        +380931300086
+                    </a>
+                </address>
+            </div>
+
+            <!-- Графік роботи -->
+            <div class="footer__schedule">
+                <h2 class="footer__title">Графік роботи</h2>
+
+                <p class="footer__hours">
+                    Пн–Пт: 08:00–20:00.<br>
+                    Сб: 09:00–15:00.<br>
+                    Нд: вихідний.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+</body>
+
+</html>
